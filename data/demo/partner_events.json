@@ -1,0 +1,31 @@
+[
+  {
+    "event_id": "EVT-901",
+    "source": "API_GATEWAY",
+    "event_type": "USER_SIGNUP",
+    "payload": {
+      "user_id": 402,
+      "tier": "PRO"
+    },
+    "timestamp": "2026-11-20T08:14:22Z"
+  },
+  {
+    "event_id": "EVT-902",
+    "source": "PAYMENT_SERVICE",
+    "event_type": "CHECKOUT_COMPLETED",
+    "payload": {
+      "order_id": 142,
+      "amount": 349.99
+    },
+    "timestamp": "2026-11-20T08:15:05Z"
+  },
+  {
+    "event_id": "EVT-903",
+    "source": "WAREHOUSE",
+    "event_type": "SHIPMENT_DISPATCHED",
+    "payload": {
+      "tracking_no": "FR-98234-X"
+    },
+    "timestamp": "2026-11-20T09:00:10Z"
+  }
+]

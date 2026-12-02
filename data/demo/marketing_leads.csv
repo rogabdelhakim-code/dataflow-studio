@@ -1,0 +1,6 @@
+lead_id,company,contact_name,email,score,country,budget
+1001,NexCorp,Alice Vane,alice@nexcorp.io,88,France,25000
+1002,BioGenix,Marc Dubreuil,m.dubreuil@biogenix.fr,94,France,50000
+1003,QuantumFlow,David Miller,dmiller@quantum.co,72,UK,18000
+1004,Aura Retail,Sarah Connor,sarah@auraretail.com,65,USA,12000
+1005,Alpine Tech,Jean Favre,jean.favre@alpinetek.ch,91,Switzerland,45000

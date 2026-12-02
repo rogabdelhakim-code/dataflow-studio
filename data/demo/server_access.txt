@@ -1,0 +1,6 @@
+timestamp	ip_address	endpoint	status_code	response_time_ms
+2026-11-24 10:15:22	192.168.1.45	/api/v1/auth	200	14.2
+2026-11-24 10:15:25	192.168.1.88	/api/v1/data	200	89.5
+2026-11-24 10:15:28	10.0.0.12	/api/v1/checkout	500	340.1
+2026-11-24 10:15:30	192.168.1.102	/api/v1/products	200	22.0
+2026-11-24 10:15:35	10.0.0.99	/api/v1/customers	404	8.4
